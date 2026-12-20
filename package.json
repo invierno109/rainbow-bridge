@@ -1,0 +1,18 @@
+{
+  "name": "rainbow-bridge",
+  "version": "1.0.1",
+  "description": "彩虹桥 Rainbow Bridge · 把任意应用接入 Windows 资源管理器「打开方式」右键菜单的文件关联工具：一条命令注册任意扩展名（APK/PDF/TXT/自定义格式）的 ProgID、图标、MIME 类型，支持高清母图重采样生成 .ico、一键卸载、批量迁移，纯 Node.js 操作注册表",
+  "main": "rainbow-bridge.js",
+  "bin": { "rainbow-bridge": "rainbow-bridge.js" },
+  "scripts": {
+    "test": "node test/selftest.js"
+  },
+  "keywords": ["windows", "file-association", "open-with", "registry", "electron", "windows-cli", "progid", "icon", "ico", "mime", "shell", "nodejs", "rainbow-bridge"],
+  "author": "rmf",
+  "license": "MIT",
+  "repository": {
+    "gitee": "https://gitee.com/invierno109/rainbow-bridge.git",
+    "github": "https://github.com/invierno109/rainbow-bridge.git"
+  },
+  "engines": { "node": ">=16" }
+}
